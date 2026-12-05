@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jelajahi spot surfing terbaik di Indonesia. Temukan ombak, destinasi, dan pengalaman surfing dari Bali hingga Mentawai.">
+  <title>NUSA SURF — Find Your Wave</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#102b2b;--deep:#073b3b;--sea:#0e7772;--mint:#c8e8d9;--sand:#f4efdf;--coral:#f17b5b;--white:#fffdf7;--muted:#607473}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--white);color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.wrap{width:min(1160px,90%);margin:auto}
+    .topbar{height:38px;background:var(--deep);color:#d9eee5;display:flex;align-items:center;justify-content:center;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+    header{position:absolute;z-index:5;top:38px;left:0;width:100%;color:white}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff45}.logo{font:700 25px "Space Grotesk";letter-spacing:-1.5px}.logo span{color:var(--coral)}.navlinks{display:flex;gap:30px;font-size:13px;font-weight:600}.navlinks a{opacity:.9}.navlinks a:hover{color:var(--mint)}.nav-cta{border:1px solid #ffffff9c;padding:11px 17px;border-radius:30px;font-size:12px;font-weight:700}.menu{display:none;background:none;border:0;color:white;font-size:25px}
+    .hero{min-height:720px;height:92vh;max-height:900px;position:relative;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#052d2bd9 0%,#052d2b82 48%,#052d2b0d 100%),url("https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=2200&q=90") center 48%/cover}
+    .hero-content{padding-top:90px;max-width:720px}.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--mint);display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:30px;height:1px;background:currentColor}.hero h1{font:600 clamp(56px,8vw,104px)/.94 "Space Grotesk";letter-spacing:-.075em;margin:25px 0}.hero h1 em{font-style:normal;color:var(--mint)}.hero p{max-width:470px;color:#e1eee8;line-height:1.8;font-size:15px}.actions{display:flex;gap:13px;margin-top:32px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 22px;border-radius:3px;background:var(--coral);color:#fff;font-size:12px;font-weight:700;letter-spacing:.04em;border:0;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}.btn-outline{background:transparent;border:1px solid #ffffffa6}.hero-note{position:absolute;bottom:34px;right:5%;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#e7f2ed}
+    .intro{padding:100px 0 90px;display:grid;grid-template-columns:1fr 1.1fr;gap:10%;align-items:start}.kicker{color:var(--sea);font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}.intro h2,.section-head h2{font:600 clamp(36px,5vw,58px)/1.04 "Space Grotesk";letter-spacing:-.06em;margin:18px 0}.intro p{color:var(--muted);font-size:15px;line-height:1.9;margin:5px 0 20px}.text-link{font-weight:700;font-size:12px;color:var(--sea);border-bottom:1px solid var(--sea);padding-bottom:5px}
+    .stats{background:var(--sand);padding:28px 0}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.stat{padding:8px 20px;border-right:1px solid #d9d2bd}.stat:last-child{border:0}.stat strong{display:block;font:600 32px "Space Grotesk";letter-spacing:-.06em}.stat span{font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+    section.destinations{padding:100px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:35px}.section-head p{max-width:360px;color:var(--muted);font-size:13px;line-height:1.8}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:25px}.filter{background:transparent;border:1px solid #d5dfd7;border-radius:30px;padding:9px 16px;font-size:11px;color:var(--muted);cursor:pointer}.filter.active,.filter:hover{background:var(--deep);color:white;border-color:var(--deep)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.spot{background:#fff;box-shadow:0 8px 35px #143b3010;overflow:hidden}.spot-img{height:260px;position:relative;overflow:hidden}.spot-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.spot:hover img{transform:scale(1.05)}.tag{position:absolute;top:15px;left:15px;background:var(--mint);color:var(--deep);font-size:10px;font-weight:700;padding:8px 11px;text-transform:uppercase;letter-spacing:.08em}.spot-body{padding:22px}.spot-meta{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--sea);font-weight:700}.spot h3{font:600 25px "Space Grotesk";letter-spacing:-.04em;margin:9px 0}.spot p{color:var(--muted);font-size:12px;line-height:1.7;min-height:42px}.spot-foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #edf0e9;padding-top:15px;margin-top:17px;font-size:11px}.level{font-weight:700;color:var(--sea)}
+    .manifesto{background:var(--deep);color:white;padding:95px 0;position:relative;overflow:hidden}.manifesto:after{content:"WAVE";position:absolute;font:700 220px "Space Grotesk";letter-spacing:-.1em;color:#ffffff08;right:-20px;bottom:-60px}.manifesto-inner{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:center}.manifesto h2{font:600 clamp(40px,6vw,70px)/.98 "Space Grotesk";letter-spacing:-.07em;margin:15px 0}.manifesto h2 em{color:var(--mint);font-style:normal}.manifesto p{color:#c6d9d1;line-height:1.9;font-size:14px}.principles{display:grid;gap:18px}.principle{display:flex;gap:17px;border-bottom:1px solid #ffffff2c;padding-bottom:17px}.num{color:var(--coral);font:600 18px "Space Grotesk"}.principle strong{display:block;font:600 17px "Space Grotesk";margin-bottom:5px}.principle span{color:#c6d9d1;font-size:12px;line-height:1.7}
+    .guide{padding:100px 0}.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}.guide-photo{height:510px;position:relative}.guide-photo img{width:100%;height:100%;object-fit:cover}.photo-caption{position:absolute;bottom:18px;left:18px;background:var(--sand);padding:13px 17px;font-size:10px;text-transform:uppercase;letter-spacing:.1em}.guide h2{font:600 clamp(38px,5vw,58px)/1.02 "Space Grotesk";letter-spacing:-.06em;margin:17px 0}.guide p{font-size:13px;line-height:1.9;color:var(--muted)}.checklist{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:25px 0}.check{font-size:12px;font-weight:600;display:flex;gap:9px;align-items:center}.check b{color:var(--sea);font-size:16px}
+    .cta{background:var(--sand);padding:80px 0}.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:30px}.cta h2{font:600 clamp(36px,5vw,55px)/1 "Space Grotesk";letter-spacing:-.06em;margin:12px 0}.cta p{font-size:13px;color:var(--muted);line-height:1.8;max-width:480px}
+    footer{background:#062d2d;color:white;padding:55px 0 25px}.footer-top{display:flex;justify-content:space-between;gap:35px;padding-bottom:45px}.footer-brand p{max-width:280px;color:#a9c4b9;font-size:12px;line-height:1.8}.footer-links{display:flex;gap:65px}.footer-links strong{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.12em;margin-bottom:15px;color:var(--mint)}.footer-links a{display:block;color:#c3d7cf;font-size:12px;margin:10px 0}.copyright{border-top:1px solid #ffffff24;padding-top:20px;display:flex;justify-content:space-between;color:#92b0a5;font-size:10px;letter-spacing:.05em}
+    .modal{position:fixed;inset:0;background:#001e1ed9;z-index:20;display:none;align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.modal-box{background:var(--white);width:min(520px,100%);padding:35px;position:relative}.close{position:absolute;right:18px;top:15px;border:0;background:none;font-size:25px;cursor:pointer}.modal h2{font:600 34px "Space Grotesk";letter-spacing:-.05em;margin:10px 0}.modal p{font-size:12px;color:var(--muted);line-height:1.7}.field{margin:14px 0}.field label{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.1em;font-weight:700;margin-bottom:7px}.field input,.field select,.field textarea{width:100%;border:1px solid #d8e0d8;background:white;padding:12px;color:var(--ink);outline-color:var(--sea)}.field textarea{min-height:75px;resize:vertical}.success{display:none;background:#e2f2e8;padding:13px;margin-top:15px;font-size:12px;color:var(--deep)}
+    @media(max-width:800px){.navlinks{display:none;position:absolute;top:82px;left:5%;right:5%;padding:20px;background:var(--deep);flex-direction:column;gap:18px}.navlinks.show{display:flex}.menu{display:block}.nav-cta{display:none}.hero{min-height:680px;height:88vh;background-position:58% center}.intro,.manifesto-inner,.guide-grid{grid-template-columns:1fr;gap:30px}.stats-grid{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border:0}.cards{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.section-head p{margin-top:15px}.guide-photo{height:380px}.cta-inner{display:block}.cta .btn{margin-top:18px}.footer-top{display:block}.footer-links{margin-top:30px;gap:45px}}
+    @media(max-width:540px){.topbar{font-size:9px}.hero h1{font-size:59px}.hero p{font-size:13px}.intro{padding:75px 0}.stats-grid{gap:10px}.stat{padding:8px 10px}.stat strong{font-size:27px}.cards{grid-template-columns:1fr}.spot-img{height:235px}.destinations,.guide{padding:75px 0!important}.manifesto{padding:75px 0}.checklist{grid-template-columns:1fr}.footer-links{gap:25px}.copyright{display:block;line-height:2.2}.modal-box{padding:28px 22px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">indonesia is calling · find your wave</div>
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="#">NUSA<span>.</span>SURF</a>
+      <nav class="navlinks" id="navlinks">
+        <a href="#destinations">Destinations</a><a href="#about">Our Story</a><a href="#guide">Surf Guide</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#destinations">EXPLORE SPOTS ↗</a>
+      <button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-content">
+        <div class="eyebrow">the archipelago of waves</div>
+        <h1>Chase the<br><em>perfect</em> wave.</h1>
+        <p>From Bali's iconic breaks to the wild swells of Mentawai. Discover Indonesia, one wave at a time.</p>
+        <div class="actions"><a class="btn" href="#destinations">DISCOVER SURF SPOTS ↗</a><a class="btn btn-outline" href="#guide">NEW TO SURFING?</a></div>
+      </div>
+      <div class="hero-note">06° south · indian ocean · indonesia</div>
+    </section>
+
+    <section class="wrap intro" id="about">
+      <div><div class="kicker">more than a destination</div><h2>A country made<br>for the <span style="color:var(--sea)">ocean.</span></h2></div>
+      <div><p>With thousands of islands, warm tropical water, and swells rolling in from the Indian Ocean, Indonesia is one of the world's great surfing playgrounds. Every coastline has its own rhythm, culture, and kind of wave.</p><p>Nusa Surf is your starting point to explore the breaks, respect the ocean, and experience the people and places that make Indonesian surf culture special.</p><a class="text-link" href="#guide">GET TO KNOW THE OCEAN ↗</a></div>
+    </section>
+
+    <section class="stats"><div class="wrap stats-grid">
+      <div class="stat"><strong>17K+</strong><span>islands across Indonesia</span></div><div class="stat"><strong>2</strong><span>ocean-facing coastlines</span></div><div class="stat"><strong>365</strong><span>days of tropical warmth</span></div><div class="stat"><strong>∞</strong><span>waves to discover</span></div>
+    </div></section>
+
+    <section class="destinations" id="destinations"><div class="wrap">
+      <div class="section-head"><div><div class="kicker">pick your playground</div><h2>Find your next<br>surf destination.</h2></div><p>Whether you're catching your first whitewater or chasing a hollow reef break, there's a wave in Indonesia with your name on it.</p></div>
+      <div class="filters" role="group" aria-label="Filter destinations">
+        <button class="filter active" data-filter="all">All destinations</button><button class="filter" data-filter="beginner">Beginner friendly</button><button class="filter" data-filter="intermediate">Intermediate</button><button class="filter" data-filter="advanced">Advanced</button>
+      </div>
+      <div class="cards" id="spotCards">
+        <article class="spot" data-level="beginner"><div class="spot-img"><img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=900&q=85" alt="Surfer riding a wave in Bali"><span class="tag">Beginner friendly</span></div><div class="spot-body"><div class="spot-meta">Bali · Indonesia</div><h3>Kuta Beach</h3><p>A welcoming beach break with surf schools, board rentals, and plenty of room to learn.</p><div class="spot-foot"><span>Best known for · Beach break</span><span class="level">● Easy</span></div></div></article>
+        <article class="spot" data-level="intermediate"><div class="spot-img"><img src="https://images.unsplash.com/photo-1455729552865-3658a5d39692?auto=format&fit=crop&w=900&q=85" alt="Tropical surf coastline"><span class="tag">Intermediate</span></div><div class="spot-body"><div class="spot-meta">West Sumatra · Indonesia</div><h3>Mentawai Islands</h3><p>A legendary surf region known for consistent swells, beautiful islands, and powerful reef breaks.</p><div class="spot-foot"><span>Best known for · Reef breaks</span><span class="level">●● Moderate</span></div></div></article>
+        <article class="spot" data-level="advanced"><div class="spot-img"><img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=900&q=85&sat=-20" alt="Powerful ocean wave"><span class="tag">Advanced</span></div><div class="spot-body"><div class="spot-meta">Sumbawa · Indonesia</div><h3>Desert Point</h3><p>A world-famous, long left-hand reef wave. Best left to experienced surfers with local guidance.</p><div class="spot-foot"><span>Best known for · Left reef</span><span class="level">●●● Challenging</span></div></div></article>
+        <article class="spot" data-level="intermediate"><div class="spot-img"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85" alt="Ocean waves rolling toward shore"><span class="tag">Intermediate</span></div><div class="spot-body"><div class="spot-meta">East Java · Indonesia</div><h3>G-Land</h3><p>Set beside a lush national park, this iconic point break is known for long, fast sections.</p><div class="spot-foot"><span>Best known for · Point break</span><span class="level">●● Moderate</span></div></div></article>
+        <article class="spot" data-level="beginner"><div class="spot-img"><img src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=900&q=85" alt="Calm tropical beach"><span class="tag">Beginner friendly</span></div><div class="spot-body"><div class="spot-meta">Bali · Indonesia</div><h3>Sanur</h3><p>A different side of Bali surfing, with reef waves that can suit progressing surfers in the right conditions.</p><div class="spot-foot"><span>Best known for · Reef break</span><span class="level">● Easy–moderate</span></div></div></article>
+        <article class="spot" data-level="advanced"><div class="spot-img"><img src="https://images.unsplash.com/photo-1502933691298-84fc14542831?auto=format&fit=crop&w=900&q=85" alt="Surfer in the ocean"><span class="tag">Advanced</span></div><div class="spot-body"><div class="spot-meta">South Sumatra · Indonesia</div><h3>Krui</h3><p>A laid-back surf coast with a variety of reef breaks and powerful waves for confident surfers.</p><div class="spot-foot"><span>Best known for · Reef breaks</span><span class="level">●●● Challenging</span></div></div></article>
+      </div>
+      <p style="font-size:10px;color:var(--muted);margin-top:20px">Surf difficulty and conditions vary by swell, tide, wind, and season. Always check local forecasts and ask local surf guides before entering the water.</p>
+    </div></section>
+
+    <section class="manifesto"><div class="wrap manifesto-inner">
+      <div><div class="kicker" style="color:var(--mint)">our philosophy</div><h2>Respect the<br>ocean. <em>Respect</em><br>the culture.</h2><p>Surfing is not just about the ride. It's about understanding the ocean, supporting local communities, and leaving every beach better than you found it.</p></div>
+      <div class="principles">
+        <div class="principle"><div class="num">01</div><div><strong>Learn before you paddle out</strong><span>Understand currents, tides, local hazards, and your own ability.</span></div></div>
+        <div class="principle"><div class="num">02</div><div><strong>Support local communities</strong><span>Choose local surf schools, guides, accommodation, and businesses.</span></div></div>
+        <div class="principle"><div class="num">03</div><div><strong>Leave no trace</strong><span>Bring reusable essentials, avoid single-use plastic, and protect marine life.</span></div></div>
+      </div>
+    </div></section>
+
+    <section class="guide" id="guide"><div class="wrap guide-grid">
+      <div class="guide-photo"><img src="https://images.unsplash.com/photo-1530053969600-caed2596d242?auto=format&fit=crop&w=1100&q=85" alt="Surfer walking with surfboard along the beach"><div class="photo-caption">Your first session starts here</div></div>
+      <div><div class="kicker">first time on a board?</div><h2>Every surfer<br>starts <span style="color:var(--sea)">somewhere.</span></h2><p>You don't need to be an expert to start. Pick a beginner-friendly beach, book a qualified instructor, and learn the basics in a safe environment.</p>
+        <div class="checklist"><div class="check"><b>✓</b> Beginner surf lesson</div><div class="check"><b>✓</b> Soft-top surfboard</div><div class="check"><b>✓</b> Reef-safe sunscreen</div><div class="check"><b>✓</b> Rash guard</div><div class="check"><b>✓</b> Local conditions check</div><div class="check"><b>✓</b> Respect surf etiquette</div></div>
+        <a class="btn" href="#contact">PLAN YOUR FIRST SURF ↗</a>
+      </div>
+    </div></section>
+
+    <section class="cta" id="contact"><div class="wrap cta-inner"><div><div class="kicker">your ocean story begins here</div><h2>Ready to find<br>your wave?</h2><p>Tell us where you want to go and what kind of surf experience you're looking for. Let's start planning your Indonesian surf adventure.</p></div><button class="btn" id="openModal">LET'S TALK SURFING ↗</button></div></section>
+  </main>
+  <footer><div class="wrap">
+    <div class="footer-top"><div class="footer-brand"><a class="logo" href="#">NUSA<span>.</span>SURF</a><p>A digital guide to surfing in Indonesia. Discover new coastlines, respect local culture, and find your own rhythm with the ocean.</p></div>
+      <div class="footer-links"><div><strong>Explore</strong><a href="#destinations">Destinations</a><a href="#guide">Surf guide</a><a href="#about">Our story</a></div><div><strong>Discover</strong><a href="#destinations">Bali</a><a href="#destinations">Mentawai</a><a href="#destinations">East Java</a></div><div><strong>Follow along</strong><a href="#contact">Contact us</a><a href="#contact">Plan a trip</a></div></div>
+    </div><div class="copyright"><span>© 2026 NUSA SURF. MADE FOR THE LOVE OF THE OCEAN.</span><span>INDONESIA · THE ARCHIPELAGO OF WAVES</span></div>
+  </div></footer>
+
+  <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box">
+    <button class="close" id="closeModal" aria-label="Close">×</button><div class="kicker">let's plan your adventure</div><h2 id="modalTitle">Tell us your surf plans.</h2><p>This demo form shows how an enquiry could work. It does not send or store your details.</p>
+    <form id="surfForm"><div class="field"><label for="name">Your name</label><input id="name" name="name" required placeholder="Your name"></div><div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" required placeholder="you@example.com"></div><div class="field"><label for="destination">Dream destination</label><select id="destination" name="destination"><option>Bali</option><option>Mentawai Islands</option><option>Sumbawa</option><option>East Java</option><option>Krui</option><option>Not sure yet</option></select></div><div class="field"><label for="experience">Surfing experience</label><select id="experience" name="experience"><option>First timer</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></div><div class="field"><label for="message">Anything else? (optional)</label><textarea id="message" name="message" placeholder="Tell us about your ideal surf trip..."></textarea></div><button class="btn" type="submit" style="width:100%">SUBMIT ENQUIRY ↗</button><div class="success" id="successMsg">Thanks! Your demo enquiry has been received in this page. Connect this form to a backend or email service to receive real submissions.</div></form>
+  </div></div>
+  <script>
+    const menuBtn=document.getElementById('menuBtn'), nav=document.getElementById('navlinks');
+    menuBtn.addEventListener('click',()=>nav.classList.toggle('show'));
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('show')));
+    document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{
+      document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
+      const filter=btn.dataset.filter;
+      document.querySelectorAll('.spot').forEach(card=>card.style.display=(filter==='all'||card.dataset.level===filter)?'':'none');
+    }));
+    const modal=document.getElementById('bookingModal');
+    document.getElementById('openModal').addEventListener('click',()=>modal.classList.add('open'));
+    document.getElementById('closeModal').addEventListener('click',()=>modal.classList.remove('open'));
+    modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open')});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape')modal.classList.remove('open')});
+    document.getElementById('surfForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('successMsg').style.display='block';e.target.querySelector('button[type="submit"]').textContent='ENQUIRY RECEIVED ✓';});
+  </script>
+</body>
+</html>
